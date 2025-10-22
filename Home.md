@@ -38,7 +38,7 @@ To connect to a remote computer, we use the "Secure Shell Protocol" (ssh), a cry
 
 To access KSU's Timur:
 
-Using your terminal (Windows 11/MacOS X and all Linux distributions come with a terminal, just search for "Terminal" to access it) type:
+Using your terminal type:
 
 ```ssh -Y username@timur.kennesaw.edu```
 
