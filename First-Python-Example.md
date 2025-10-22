@@ -6,7 +6,9 @@ First, log into the JupyterHub server on Timur: https://github.com/apapaefs/Firs
 
 After you have performed step 4, you should have a new notebook open called ```Untitled.ipynb```. You can write code in there. 
 
-As a first test, type: 
+As a first test, let's load the NumPy (numerical Python) module and use it to get the value of π. 
+
+Type: 
 
 ```python
 import numpy as np
@@ -32,5 +34,4 @@ You can now print it by adding:
 print("The value of pi^2 is", pisq)
 ```
 
-
-
+As an exercise: figure out how to get the value of the Euler constant from NumPy! (See the NumPy manual on the web). 
