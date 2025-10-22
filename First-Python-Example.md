@@ -14,4 +14,23 @@ import numpy as np
 print("The value of pi is", np.pi)
 ```
 
+To "execute" the block of code, make sure it is currently active and either press the "play" button, or hit Shift-Enter. 
+
 If this successful, then congratulations, you've written your first Python script!
+
+You can also use Python to calculate the value of $π^2$. In the same notebook, add in a following block:
+
+```python
+pisq = np.pi**2 
+```
+
+This has created a new variable called ```pisq``` and assigned it to the value of $π^2$. 
+
+You can now print it by adding:
+
+```python
+print("The value of pi^2 is", pisq)
+```
+
+
+
