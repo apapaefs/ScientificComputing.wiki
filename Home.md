@@ -1,4 +1,4 @@
-# Welcome to the FirstYearScholars wiki!
+# Welcome to the Scientific Computing wiki!
 
 ## Virtual Private Network
 
