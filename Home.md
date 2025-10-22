@@ -54,7 +54,7 @@ Type
 
 ```exit``` to disconnect. 
 
-## Logging into the JupyterHub Server:
+## Logging into the JupyterHub Server
 
 1. If you are not on the KSU network while at KSU, you will first need to use the GlobalProtect VPN. If you are at KSU and still can't connect (e.g. you get ```ssh: Could not resolve hostname blah.dasda: nodename nor servname provided, or not known''') then try connecting to the VPN. 
 
