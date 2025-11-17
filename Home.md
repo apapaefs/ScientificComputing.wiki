@@ -58,7 +58,7 @@ Type
 
 1. If you are not on the KSU network while at KSU, you will first need to use the GlobalProtect VPN. If you are at KSU and still can't connect (e.g. you get ```ssh: Could not resolve hostname blah.blah: nodename nor servname provided, or not known''') then try connecting to the VPN. 
 
-2. Open a Terminal *locally* on your computer and create a secure forwarding port by typing:
+2. Open a Terminal *locally* (meaning, on your computer, and not while ssh'd into timur!) and create a secure forwarding port by typing:
 
 ```ssh -N -f -L 8887:localhost:8000 username@timur.kennesaw.edu```
 
